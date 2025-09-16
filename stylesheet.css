@@ -1,0 +1,32 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+    box-sizing: content-box;
+}
+
+h1 {
+    text-align: center;
+    background-color: green;
+    border: solid 3px;
+    border-color: antiquewhite;
+    color: antiquewhite;
+}
+
+ul h2 li{
+ display: inline-block;
+}
+
+a {
+    color: antiquewhite;
+}
+
+h2 {
+text-align: center;
+background-color: grey;
+border: dotted 2px black;    
+}
+
+img {
+    display: block;
+    margin: auto;
+    border: solid 2px orange;
+}
